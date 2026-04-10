@@ -1,0 +1,22 @@
+{
+  "name": "ollama-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Ollama local LLM integration with Antigravity",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "ollama-mcp-server": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "@types/node": "^22.15.2"
+  }
+}
